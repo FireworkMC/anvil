@@ -1,6 +1,6 @@
 module github.com/FireworkMC/anvil
 
-go 1.25
+go 1.25.0
 
 require (
 	github.com/bits-and-blooms/bitset v1.29.0
@@ -15,5 +15,5 @@ require (
 require (
 	github.com/google/go-cmp v0.7.0 // indirect
 	golang.org/x/sys v0.29.0 // indirect
-	golang.org/x/text v0.28.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
